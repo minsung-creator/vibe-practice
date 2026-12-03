@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김민성 | 자기소개</title>
+<style>
+  :root {
+    --navy: #0f1b3d;
+    --navy-soft: #4a5878;
+    --gold: #b08d3c;
+    --gold-soft: #e9dcc0;
+    --line: #e3e6ee;
+    --paper: #ffffff;
+    --tint: #f7f8fb;
+    --serif: "Noto Serif KR", "Batang", Georgia, serif;
+    --sans: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+
+    --fs-small: 0.8rem;
+    --fs-link: 1.5rem;
+    --gutter: 32px;
+    --page-bottom: 64px;
+    --hero-top: 120px;
+    --hero-bottom: 88px;
+    --section-pad: 80px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--paper);
+    color: var(--navy);
+    font-family: var(--sans);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 var(--gutter) var(--page-bottom);
+  }
+
+  /* 공통 타이포그래피 */
+  h1, h2, .section-no, .card-no, .card-title, .contact a {
+    font-family: var(--serif);
+  }
+  h1, h2, .card-title { font-weight: 700; }
+
+  /* 헤더: 표지 느낌 */
+  header {
+    padding: var(--hero-top) 0 var(--hero-bottom);
+    border-bottom: 1px solid var(--line);
+  }
+  header::before {
+    content: "";
+    display: block;
+    width: 64px;
+    height: 4px;
+    background: var(--gold);
+    margin-bottom: 40px;
+  }
+  .label {
+    font-size: var(--fs-small);
+    font-weight: 500;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 20px;
+  }
+  h1 {
+    font-size: clamp(3.5rem, 11vw, 6rem);
+    letter-spacing: 0.06em;
+    line-height: 1.1;
+  }
+  .tagline {
+    margin-top: 28px;
+    font-size: 1.25rem;
+    font-weight: 300;
+    letter-spacing: 0.04em;
+    color: var(--navy-soft);
+  }
+
+  /* 섹션 */
+  section {
+    padding: var(--section-pad) 0;
+    border-bottom: 1px solid var(--line);
+  }
+  section:last-of-type { border-bottom: none; }
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+  .section-head::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--gold-soft);
+  }
+  .section-no {
+    font-size: 0.95rem;
+    letter-spacing: 0.1em;
+    color: var(--gold);
+  }
+  h2 { font-size: 1.6rem; }
+
+  /* 관심 분야 카드 */
+  .cards {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+  .cards li {
+    background: var(--tint);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--gold);
+    padding: 40px 32px 44px;
+  }
+  .card-no {
+    display: block;
+    font-size: 0.9rem;
+    letter-spacing: 0.12em;
+    color: var(--gold);
+    margin-bottom: 20px;
+  }
+  .card-title { font-size: 1.7rem; }
+
+  /* 연락처 */
+  .contact-label {
+    font-size: var(--fs-small);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--navy-soft);
+    margin-bottom: 8px;
+  }
+  .contact a {
+    font-size: var(--fs-link);
+    color: var(--navy);
+    text-decoration: none;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 2px;
+  }
+  .contact a:hover,
+  .contact a:focus-visible {
+    background: var(--navy);
+    color: var(--paper);
+    border-bottom-color: var(--navy);
+  }
+
+  footer {
+    padding-top: 32px;
+    border-top: 1px solid var(--line);
+    font-size: var(--fs-small);
+    letter-spacing: 0.08em;
+    color: var(--navy-soft);
+  }
+
+  @media (max-width: 600px) {
+    :root {
+      --fs-link: 1.15rem;
+      --gutter: 24px;
+      --page-bottom: 48px;
+      --hero-top: 72px;
+      --hero-bottom: 56px;
+      --section-pad: 56px;
+    }
+    .cards { grid-template-columns: 1fr; }
+    .contact a { word-break: break-all; }
+  }
+</style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <p class="label">Self Introduction</p>
+      <h1>김민성</h1>
+      <p class="tagline">삼육대학교 인공지능융합학부</p>
+    </header>
+
+    <section>
+      <div class="section-head">
+        <span class="section-no">01</span>
+        <h2>관심 분야</h2>
+      </div>
+      <ul class="cards">
+        <li>
+          <span class="card-no">A</span>
+          <span class="card-title">창업</span>
+        </li>
+        <li>
+          <span class="card-no">B</span>
+          <span class="card-title">공무원</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="contact">
+      <div class="section-head">
+        <span class="section-no">02</span>
+        <h2>연락처</h2>
+      </div>
+      <p class="contact-label">Email</p>
+      <a href="mailto:minsung0111@syusw.ac.kr">minsung0111@syusw.ac.kr</a>
+    </section>
+
+    <footer>&copy; 2026 김민성</footer>
+  </main>
+</body>
+</html>
